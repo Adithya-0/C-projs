@@ -1,0 +1,6 @@
+../Src/uart.c:20:5:__io_putchar	16	static
+../Src/uart.c:26:6:uart_init	8	static
+../Src/uart.c:64:6:uart_write	16	static
+../Src/uart.c:72:17:compute_uart_bd	16	static
+../Src/uart.c:77:13:uart_set_baudrate	16	static
+../Src/uart.c:82:5:uart_read	16	static

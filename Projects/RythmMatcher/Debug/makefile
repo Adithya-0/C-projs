@@ -59,8 +59,8 @@ all: main-build
 main-build: RythmMatcher.elf secondary-outputs
 
 # Tool invocations
-RythmMatcher.elf RythmMatcher.map: $(OBJS) $(USER_OBJS) /Users/adithyar/Documents/Studies/Microcontrollers/Projects/RythmMatcher/STM32F411RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "RythmMatcher.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/adithyar/Documents/Studies/Microcontrollers/Projects/RythmMatcher/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RythmMatcher.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+RythmMatcher.elf RythmMatcher.map: $(OBJS) $(USER_OBJS) /Users/adithyar/Documents/Studies/Microcontrollers/ProjectsRepo/C-projs/Projects/RythmMatcher/STM32F411RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "RythmMatcher.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/adithyar/Documents/Studies/Microcontrollers/ProjectsRepo/C-projs/Projects/RythmMatcher/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RythmMatcher.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
